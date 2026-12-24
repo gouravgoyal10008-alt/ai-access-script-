@@ -518,7 +518,7 @@ task.spawn(function()
                 if item.Type == "Click" then
                     local guiElement = item.Gui
                     local x = guiElement.AbsolutePosition.X + (guiElement.AbsoluteSize.X / 2)
-                    local y = guiElement.AbsolutePosition.Y + (guiElement.AbsolutePosition.Y + (guiElement.AbsoluteSize.Y / 2) + 33
+                    local y = guiElement.AbsolutePosition.Y + (guiElement.AbsoluteSize.Y / 2) + 33
                     
                     pcall(function()
                         VirtualInputManager:SendMouseButtonEvent(x, y, 0, true, game, 0)
